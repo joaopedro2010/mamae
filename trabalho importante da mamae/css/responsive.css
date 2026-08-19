@@ -1,0 +1,255 @@
+/* ========================================
+   RESPONSIVIDADE
+   ======================================== */
+
+/* Tablet */
+@media (max-width: 1024px) {
+    .hero-title {
+        font-size: 3rem;
+    }
+    
+    .hero-grid {
+        gap: 40px;
+    }
+    
+    .diferenciais-grid,
+    .specialties-preview-grid,
+    .pillars-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    
+    .footer-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+    
+    .contact-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .specialty-detail-content {
+        grid-template-columns: 1fr;
+    }
+    
+    .cta-content {
+        flex-direction: column;
+        text-align: center;
+    }
+    
+    .cta-description {
+        max-width: 100%;
+    }
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+    .menu-toggle {
+        display: flex;
+    }
+    
+    .main-nav {
+        position: fixed;
+        top: 0;
+        right: -100%;
+        width: 300px;
+        height: 100vh;
+        background: var(--white);
+        padding: 80px 30px 30px;
+        box-shadow: var(--shadow-lg);
+        transition: var(--transition);
+        overflow-y: auto;
+    }
+    
+    .main-nav.open {
+        right: 0;
+    }
+    
+    .main-nav ul {
+        flex-direction: column;
+        gap: 4px;
+        align-items: stretch;
+    }
+    
+    .main-nav ul li a {
+        padding: 12px 16px;
+        border-radius: 8px;
+        display: block;
+    }
+    
+    .main-nav ul li a.btn {
+        text-align: center;
+        margin-top: 8px;
+    }
+    
+    .hero {
+        padding: 120px 0 40px;
+        min-height: auto;
+    }
+    
+    .hero-grid {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+    
+    .hero-title {
+        font-size: 2.4rem;
+    }
+    
+    .hero-image-wrapper img {
+        height: 300px;
+    }
+    
+    .hero-stats {
+        gap: 20px;
+        flex-wrap: wrap;
+    }
+    
+    .stat-number {
+        font-size: 1.6rem;
+    }
+    
+    .page-title {
+        font-size: 2.2rem;
+    }
+    
+    .section-title {
+        font-size: 2rem;
+    }
+    
+    .about-grid {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+    
+    .about-image img {
+        height: 300px;
+    }
+    
+    .about-values {
+        grid-template-columns: 1fr;
+    }
+    
+    .diferenciais-grid,
+    .specialties-preview-grid,
+    .pillars-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .footer-grid {
+        grid-template-columns: 1fr;
+        gap: 24px;
+    }
+    
+    .footer-bottom {
+        flex-direction: column;
+        gap: 8px;
+    }
+    
+    .testimonial-card {
+        padding: 24px 20px;
+    }
+    
+    .testimonial-card blockquote {
+        font-size: 1rem;
+    }
+    
+    .contact-form-wrapper {
+        padding: 24px;
+    }
+    
+    .contact-credentials {
+        flex-direction: column;
+        gap: 12px;
+    }
+    
+    .specialty-detail-header {
+        flex-direction: column;
+        text-align: center;
+    }
+    
+    .specialty-detail-header h2 {
+        font-size: 1.6rem;
+    }
+    
+    .faq-question {
+        font-size: 0.95rem;
+        padding: 14px 18px;
+    }
+    
+    .faq-answer {
+        font-size: 0.9rem;
+    }
+    
+    .timeline {
+        padding-left: 20px;
+    }
+    
+    .timeline::before {
+        left: 4px;
+    }
+    
+    .timeline-year {
+        left: -20px;
+        font-size: 0.7rem;
+        padding: 2px 10px;
+    }
+    
+    .timeline-content {
+        padding: 16px 20px;
+    }
+    
+    .hero-actions {
+        flex-direction: column;
+    }
+    
+    .hero-actions .btn {
+        width: 100%;
+        justify-content: center;
+    }
+    
+    .cta-actions {
+        flex-direction: column;
+        width: 100%;
+    }
+    
+    .cta-actions .btn {
+        width: 100%;
+        justify-content: center;
+    }
+}
+
+/* Mobile Small */
+@media (max-width: 480px) {
+    .container {
+        padding: 0 16px;
+    }
+    
+    .hero-title {
+        font-size: 1.8rem;
+    }
+    
+    .hero-description {
+        font-size: 1rem;
+    }
+    
+    .section-title {
+        font-size: 1.6rem;
+    }
+    
+    .section-subtitle {
+        font-size: 1rem;
+    }
+    
+    .logo h1 {
+        font-size: 1.2rem;
+    }
+    
+    .page-title {
+        font-size: 1.8rem;
+    }
+    
+    .specialty-detail-icon {
+        width: 56px;
+        height: 56px;
+        font-size: 2.2rem;
+    }
+}

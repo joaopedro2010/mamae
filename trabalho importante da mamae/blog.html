@@ -1,0 +1,665 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>
+      Ansiedade: como identificar e buscar ajuda | Dra. Ísis Del Corso
+    </title>
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/responsive.css" />
+    <link rel="stylesheet" href="css/animations.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300..700&family=Playfair+Display:ital,wght@0,400..700;1,400..700&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      .blog-post {
+        padding: 40px 0 60px;
+        background: var(--white);
+      }
+
+      .blog-post-header {
+        max-width: 800px;
+        margin: 0 auto 40px;
+      }
+
+      .blog-post-header .blog-category {
+        display: inline-block;
+        background: var(--primary);
+        color: var(--white);
+        font-size: 0.7rem;
+        text-transform: uppercase;
+        letter-spacing: 1px;
+        padding: 4px 14px;
+        border-radius: 50px;
+        font-weight: 600;
+        margin-bottom: 16px;
+      }
+
+      .blog-post-header h1 {
+        font-family: var(--font-serif);
+        font-size: 2.6rem;
+        color: var(--primary-dark);
+        line-height: 1.2;
+        margin-bottom: 12px;
+      }
+
+      .blog-post-header .post-meta {
+        display: flex;
+        gap: 20px;
+        color: var(--text-light);
+        font-size: 0.9rem;
+      }
+
+      .blog-post-image {
+        max-width: 800px;
+        margin: 0 auto 40px;
+        border-radius: var(--radius);
+        overflow: hidden;
+        box-shadow: var(--shadow-md);
+      }
+
+      .blog-post-image img {
+        width: 100%;
+        height: 400px;
+        object-fit: cover;
+      }
+
+      .blog-post-content {
+        max-width: 800px;
+        margin: 0 auto;
+        font-size: 1.1rem;
+        line-height: 1.8;
+        color: var(--text-dark);
+      }
+
+      .blog-post-content h2 {
+        font-family: var(--font-serif);
+        font-size: 1.8rem;
+        color: var(--primary-dark);
+        margin: 40px 0 16px;
+      }
+
+      .blog-post-content h3 {
+        font-family: var(--font-serif);
+        font-size: 1.3rem;
+        color: var(--primary-dark);
+        margin: 30px 0 12px;
+      }
+
+      .blog-post-content p {
+        margin-bottom: 20px;
+      }
+
+      .blog-post-content ul {
+        margin: 16px 0 24px 24px;
+      }
+
+      .blog-post-content ul li {
+        margin-bottom: 8px;
+        padding-left: 8px;
+      }
+
+      .blog-post-content blockquote {
+        border-left: 4px solid var(--primary);
+        padding: 16px 24px;
+        margin: 24px 0;
+        background: var(--cream);
+        border-radius: 0 var(--radius) var(--radius) 0;
+        font-family: var(--font-serif);
+        font-style: italic;
+        color: var(--text-muted);
+      }
+
+      .blog-post-content .highlight-box {
+        background: var(--cream);
+        padding: 24px 28px;
+        border-radius: var(--radius);
+        margin: 24px 0;
+        border: 1px solid var(--beige);
+      }
+
+      .blog-post-content .highlight-box strong {
+        color: var(--primary-dark);
+      }
+
+      .blog-post-footer {
+        max-width: 800px;
+        margin: 40px auto 0;
+        padding-top: 30px;
+        border-top: 2px solid var(--beige);
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        flex-wrap: wrap;
+        gap: 16px;
+      }
+
+      .blog-post-footer .tags {
+        display: flex;
+        gap: 8px;
+        flex-wrap: wrap;
+      }
+
+      .blog-post-footer .tags span {
+        background: var(--cream);
+        padding: 4px 14px;
+        border-radius: 50px;
+        font-size: 0.8rem;
+        color: var(--text-muted);
+      }
+
+      .blog-post-footer .share {
+        display: flex;
+        gap: 10px;
+      }
+
+      .blog-post-footer .share a {
+        width: 40px;
+        height: 40px;
+        border-radius: 50%;
+        background: var(--cream);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        transition: var(--transition);
+        color: var(--text-muted);
+      }
+
+      .blog-post-footer .share a:hover {
+        background: var(--primary);
+        color: var(--white);
+      }
+
+      .blog-author-box {
+        max-width: 800px;
+        margin: 40px auto 0;
+        background: var(--cream);
+        padding: 30px;
+        border-radius: var(--radius);
+        display: flex;
+        gap: 24px;
+        align-items: center;
+      }
+
+      .blog-author-box .author-avatar {
+        width: 80px;
+        height: 80px;
+        border-radius: 50%;
+        background: var(--beige);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 2.5rem;
+      }
+
+      .blog-author-box .author-info h4 {
+        font-family: var(--font-serif);
+        color: var(--primary-dark);
+        font-size: 1.1rem;
+      }
+
+      .blog-author-box .author-info p {
+        color: var(--text-muted);
+        font-size: 0.95rem;
+        margin: 0;
+      }
+
+      .related-posts {
+        max-width: 800px;
+        margin: 40px auto 0;
+      }
+
+      .related-posts h3 {
+        font-family: var(--font-serif);
+        font-size: 1.4rem;
+        color: var(--primary-dark);
+        margin-bottom: 20px;
+      }
+
+      .related-posts-grid {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 20px;
+      }
+
+      .related-post-card {
+        background: var(--cream);
+        padding: 20px;
+        border-radius: var(--radius);
+        transition: var(--transition);
+      }
+
+      .related-post-card:hover {
+        transform: translateY(-4px);
+        box-shadow: var(--shadow-sm);
+      }
+
+      .related-post-card h4 {
+        font-size: 0.95rem;
+        color: var(--primary-dark);
+        margin-bottom: 4px;
+      }
+
+      .related-post-card h4 a {
+        transition: var(--transition);
+      }
+
+      .related-post-card h4 a:hover {
+        color: var(--primary);
+      }
+
+      .related-post-card span {
+        font-size: 0.8rem;
+        color: var(--text-light);
+      }
+
+      @media (max-width: 768px) {
+        .blog-post-header h1 {
+          font-size: 1.8rem;
+        }
+
+        .blog-post-content {
+          font-size: 1rem;
+        }
+
+        .blog-author-box {
+          flex-direction: column;
+          text-align: center;
+        }
+
+        .related-posts-grid {
+          grid-template-columns: 1fr;
+        }
+
+        .blog-post-footer {
+          flex-direction: column;
+          align-items: stretch;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <!-- ===== HEADER ===== -->
+    <header id="header" class="header">
+      <div class="container">
+        <div class="header-inner">
+          <div class="logo">
+            <a href="index.html">
+              <h1>Dra. Ísis Del Corso</h1>
+              <span>Médica de Família</span>
+            </a>
+          </div>
+          <nav class="main-nav" id="mainNav">
+            <ul>
+              <li><a href="index.html">Início</a></li>
+              <li><a href="sobre.html">Sobre</a></li>
+              <li><a href="especialidades.html">Especialidades</a></li>
+              <li><a href="depoimentos.html">Depoimentos</a></li>
+              <li><a href="blog.html" class="active">Blog</a></li>
+              <li>
+                <a href="contato.html" class="btn btn-primary btn-sm"
+                  >Agendar Consulta</a
+                >
+              </li>
+            </ul>
+          </nav>
+          <button class="menu-toggle" id="menuToggle" aria-label="Menu">
+            <span></span><span></span><span></span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <!-- ===== BLOG POST ===== -->
+    <section class="blog-post">
+      <div class="container">
+        <div class="blog-post-header">
+          <span class="blog-category">Saúde Mental</span>
+          <h1>Ansiedade: como identificar e buscar ajuda</h1>
+          <div class="post-meta">
+            <span>📅 15 de março de 2026</span>
+            <span>⏱️ 5 min de leitura</span>
+            <span>👤 Dra. Ísis Del Corso</span>
+          </div>
+        </div>
+
+        <div class="blog-post-image">
+          <img
+            src="assets/images/blog-ansiedade.jpg"
+            alt="Ansiedade: como identificar e buscar ajuda"
+          />
+        </div>
+
+        <div class="blog-post-content">
+          <p>
+            A ansiedade é uma das principais queixas nos consultórios médicos
+            atualmente. Embora seja uma resposta natural do corpo a situações de
+            estresse, quando se torna excessiva e persistente, pode afetar
+            significativamente a qualidade de vida.
+          </p>
+
+          <h2>O que é a ansiedade?</h2>
+          <p>
+            A ansiedade é uma reação emocional normal que nos prepara para lidar
+            com situações desafiadoras ou perigosas. Ela ativa o sistema nervoso
+            simpático, liberando hormônios como a adrenalina, que nos deixam em
+            estado de alerta.
+          </p>
+          <p>
+            No entanto, quando essa resposta é ativada com muita frequência ou
+            intensidade, mesmo na ausência de ameaças reais, pode se tornar um
+            transtorno de ansiedade.
+          </p>
+
+          <h2>Sinais de alerta</h2>
+          <p>
+            É importante reconhecer os sinais de que a ansiedade pode estar se
+            tornando um problema. Alguns dos principais sintomas incluem:
+          </p>
+          <ul>
+            <li>
+              <strong>Preocupação excessiva</strong> e dificuldade em controlar
+              pensamentos negativos
+            </li>
+            <li><strong>Dificuldade para dormir</strong> ou sono agitado</li>
+            <li><strong>Palpitações</strong>, sudorese e tremores</li>
+            <li>
+              <strong>Dificuldade de concentração</strong> e sensação de mente
+              vazia
+            </li>
+            <li>
+              <strong>Irritabilidade</strong> e sensação de estar sempre no
+              limite
+            </li>
+            <li>
+              <strong>Sintomas físicos</strong> como tensão muscular, dores de
+              cabeça e problemas digestivos
+            </li>
+          </ul>
+
+          <blockquote>
+            "A ansiedade não é uma fraqueza de caráter. É um sinal de que algo
+            no seu corpo ou na sua rotina precisa de atenção. E buscar ajuda é
+            um ato de coragem."
+          </blockquote>
+
+          <h2>Quando buscar ajuda profissional?</h2>
+          <p>
+            É hora de procurar ajuda quando a ansiedade começa a interferir no
+            seu dia a dia:
+          </p>
+          <ul>
+            <li>Quando afeta seu trabalho ou estudos</li>
+            <li>Quando prejudica seus relacionamentos</li>
+            <li>
+              Quando você evita situações sociais ou atividades que antes
+              gostava
+            </li>
+            <li>Quando os sintomas físicos se tornam incapacitantes</li>
+            <li>Quando você sente que não consegue lidar sozinho</li>
+          </ul>
+
+          <div class="highlight-box">
+            <p>
+              <strong>💡 Dica importante:</strong> A ansiedade é tratável e
+              existem diversas abordagens eficazes, incluindo psicoterapia,
+              medicamentos e técnicas de relaxamento. O primeiro passo é
+              reconhecer que você precisa de ajuda e buscar um profissional de
+              confiança.
+            </p>
+          </div>
+
+          <h2>Estratégias para o dia a dia</h2>
+          <p>
+            Além do acompanhamento profissional, algumas práticas podem ajudar a
+            gerenciar a ansiedade no cotidiano:
+          </p>
+
+          <h3>1. Respiração consciente</h3>
+          <p>
+            A respiração profunda é uma das ferramentas mais poderosas para
+            acalmar o sistema nervoso. Experimente a técnica 4-7-8: inspire por
+            4 segundos, segure por 7 e expire lentamente por 8 segundos.
+          </p>
+
+          <h3>2. Atividade física regular</h3>
+          <p>
+            A prática de exercícios libera endorfinas, que melhoram o humor e
+            reduzem o estresse. Não precisa ser intenso: uma caminhada de 30
+            minutos já traz benefícios.
+          </p>
+
+          <h3>3. Rotina de sono</h3>
+          <p>
+            O sono de qualidade é fundamental para a regulação emocional.
+            Mantenha horários regulares e crie um ambiente propício para o
+            descanso.
+          </p>
+
+          <h3>4. Alimentação equilibrada</h3>
+          <p>
+            Uma dieta rica em nutrientes e pobre em açúcares e cafeína pode
+            ajudar a estabilizar o humor e reduzir os picos de ansiedade.
+          </p>
+
+          <h3>5. Conexão social</h3>
+          <p>
+            Manter contato com pessoas queridas e compartilhar sentimentos é
+            essencial para o bem-estar emocional. Não se isole.
+          </p>
+
+          <h2>Conclusão</h2>
+          <p>
+            A ansiedade é uma experiência humana comum, mas não precisa dominar
+            sua vida. Com o apoio certo e estratégias adequadas, é possível
+            aprender a gerenciá-la e recuperar o equilíbrio.
+          </p>
+          <p>
+            Se você está enfrentando dificuldades, lembre-se: você não está
+            sozinho. Buscar ajuda é o primeiro passo para uma vida mais leve e
+            saudável.
+          </p>
+        </div>
+
+        <!-- Autor -->
+        <div class="blog-author-box">
+          <div class="author-avatar">👩‍⚕️</div>
+          <div class="author-info">
+            <h4>Dra. Ísis Del Corso</h4>
+            <p>
+              Médica de Família com mais de 13 anos de experiência. Especialista
+              em Saúde da Mulher, Saúde Mental e Medicina Integrativa. Acredita
+              que o cuidado vai além do sintoma, enxergando cada paciente como
+              um todo.
+            </p>
+          </div>
+        </div>
+
+        <!-- Footer do Post -->
+        <div class="blog-post-footer">
+          <div class="tags">
+            <span>#Ansiedade</span>
+            <span>#SaúdeMental</span>
+            <span>#BemEstar</span>
+            <span>#Autocuidado</span>
+          </div>
+          <div class="share">
+            <a href="#" aria-label="Compartilhar no Facebook">📘</a>
+            <a href="#" aria-label="Compartilhar no Twitter">🐦</a>
+            <a href="#" aria-label="Compartilhar no LinkedIn">🔗</a>
+            <a href="#" aria-label="Compartilhar por WhatsApp">💬</a>
+          </div>
+        </div>
+
+        <!-- Posts Relacionados -->
+        <div class="related-posts">
+          <h3>📚 Você também pode gostar</h3>
+          <div class="related-posts-grid">
+            <div class="related-post-card">
+              <h4>
+                <a href="#">Esgotamento mental: como reconhecer e recuperar</a>
+              </h4>
+              <span>📅 8 de fevereiro de 2026</span>
+            </div>
+            <div class="related-post-card">
+              <h4>
+                <a href="#"
+                  >O que é Medicina Integrativa e como pode ajudar você</a
+                >
+              </h4>
+              <span>📅 1 de março de 2026</span>
+            </div>
+            <div class="related-post-card">
+              <h4>
+                <a href="#">Sono reparador: 7 dicas para dormir melhor</a>
+              </h4>
+              <span>📅 22 de fevereiro de 2026</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- CTA -->
+        <div
+          style="
+            max-width: 800px;
+            margin: 40px auto 0;
+            text-align: center;
+            background: var(--cream);
+            padding: 40px;
+            border-radius: var(--radius);
+          "
+        >
+          <h3
+            style="font-family: var(--font-serif); color: var(--primary-dark)"
+          >
+            Quer cuidar da sua saúde mental?
+          </h3>
+          <p style="color: var(--text-muted); margin-bottom: 20px">
+            Agende uma consulta e tenha um atendimento humanizado, com escuta de
+            verdade e cuidado integral.
+          </p>
+          <a href="contato.html" class="btn btn-primary">Agendar Consulta</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== FOOTER ===== -->
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-grid">
+          <div class="footer-brand">
+            <h3>Dra. Ísis Del Corso</h3>
+            <p>
+              Médica de Família dedicada a cuidar de você e da sua família com
+              atenção, ciência e acolhimento.
+            </p>
+            <div class="footer-social">
+              <a href="#" aria-label="Instagram" class="social-link">
+                <svg
+                  width="24"
+                  height="24"
+                  viewBox="0 0 24 24"
+                  fill="currentColor"
+                >
+                  <path
+                    d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069z"
+                  />
+                </svg>
+              </a>
+              <a href="#" aria-label="Facebook" class="social-link">
+                <svg
+                  width="24"
+                  height="24"
+                  viewBox="0 0 24 24"
+                  fill="currentColor"
+                >
+                  <path
+                    d="M22 12c0-5.523-4.477-10-10-10S2 6.477 2 12c0 4.991 3.657 9.128 8.438 9.879V14.89h-2.54V12h2.54V9.797c0-2.506 1.492-3.89 3.777-3.89 1.094 0 2.238.195 2.238.195v2.46h-1.26c-1.243 0-1.63.771-1.63 1.562V12h2.773l-.443 2.89h-2.33v6.989C18.343 21.129 22 16.99 22 12z"
+                  />
+                </svg>
+              </a>
+              <a href="#" aria-label="YouTube" class="social-link">
+                <svg
+                  width="24"
+                  height="24"
+                  viewBox="0 0 24 24"
+                  fill="currentColor"
+                >
+                  <path
+                    d="M23.498 6.186a3.016 3.016 0 00-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 00.502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 002.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 002.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814z"
+                  />
+                </svg>
+              </a>
+            </div>
+          </div>
+
+          <div class="footer-links">
+            <h4>Navegação</h4>
+            <ul>
+              <li><a href="index.html">Início</a></li>
+              <li><a href="sobre.html">Sobre</a></li>
+              <li><a href="especialidades.html">Especialidades</a></li>
+              <li><a href="depoimentos.html">Depoimentos</a></li>
+              <li><a href="blog.html">Blog</a></li>
+              <li><a href="contato.html">Contato</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-links">
+            <h4>Atendimento</h4>
+            <ul>
+              <li><a href="contato.html">Agendar Consulta</a></li>
+              <li><a href="contato.html#faq">Perguntas Frequentes</a></li>
+              <li><a href="contato.html#localizacao">Localização</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-contact">
+            <h4>Contato</h4>
+            <ul>
+              <li>
+                <span class="contact-icon">📞</span>
+                <a href="tel:+5541998520705">(41) 99852-0705</a>
+              </li>
+              <li>
+                <span class="contact-icon">✉️</span>
+                <a href="mailto:contato@draisis.com.br"
+                  >contato@draisis.com.br</a
+                >
+              </li>
+              <li>
+                <span class="contact-icon">📍</span>
+                <span>Av. Rep. Argentina, 3021<br />Portão - Curitiba/PR</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <p>Dra. Ísis Del Corso – CRM/PR 30.222 | RQE 18934</p>
+          <p>© 2026 Todos os direitos reservados.</p>
+        </div>
+      </div>
+    </footer>
+
+    <button class="back-to-top" id="backToTop" aria-label="Voltar ao topo">
+      <svg
+        width="24"
+        height="24"
+        viewBox="0 0 24 24"
+        fill="none"
+        stroke="currentColor"
+        stroke-width="2"
+      >
+        <path d="M18 15l-6-6-6 6" />
+      </svg>
+    </button>
+
+    <script src="js/smooth-scroll.js"></script>
+    <script src="js/main.js"></script>
+  </body>
+</html>

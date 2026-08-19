@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contato | Dra. Ísis Del Corso</title>
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/responsive.css" />
+    <link rel="stylesheet" href="css/animations.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300..700&family=Playfair+Display:ital,wght@0,400..700;1,400..700&display=swap" rel="stylesheet" />
+</head>
+<body>
+    <!-- ===== HEADER ===== -->
+    <header id="header" class="header">
+        <div class="container">
+            <div class="header-inner">
+                <div class="logo">
+                    <a href="index.html">
+                        <h1>Dra. Ísis Del Corso</h1>
+                        <span>Médica de Família</span>
+                    </a>
+                </div>
+                <nav class="main-nav" id="mainNav">
+                    <ul>
+                        <li><a href="index.html">Início</a></li>
+                        <li><a href="sobre.html">Sobre</a></li>
+                        <li><a href="especialidades.html">Especialidades</a></li>
+                        <li><a href="depoimentos.html">Depoimentos</a></li>
+                        <li><a href="blog.html">Blog</a></li>
+                        <li><a href="contato.html" class="active btn btn-primary btn-sm">Agendar Consulta</a></li>
+                    </ul>
+                </nav>
+                <button class="menu-toggle" id="menuToggle" aria-label="Menu">
+                    <span></span><span></span><span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- ===== PAGE HEADER ===== -->
+    <section class="page-header">
+        <div class="container">
+            <div class="page-header-content">
+                <span class="section-tag">Contato</span>
+                <h1 class="page-title">Vamos cuidar da sua saúde</h1>
+                <p class="page-description">Agende sua consulta, tire dúvidas ou conheça melhor meu trabalho.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== CONTACT SECTION ===== -->
+    <section class="contact-section">
+        <div class="container">
+            <div class="contact-grid">
+                <!-- Informações -->
+                <div class="contact-info">
+                    <h2>Onde eu atendo</h2>
+                    <div class="contact-info-item">
+                        <span class="contact-info-icon">📍</span>
+                        <div>
+                            <strong>Endereço</strong>
+                            <p>Av. Rep. Argentina, 3021 - Piso L - Sala 19<br />Portão - Curitiba/PR</p>
+                        </div>
+                    </div>
+                    <div class="contact-info-item">
+                        <span class="contact-info-icon">📞</span>
+                        <div>
+                            <strong>Telefone</strong>
+                            <p><a href="tel:+5541998520705">(41) 99852-0705</a></p>
+                        </div>
+                    </div>
+                    <div class="contact-info-item">
+                        <span class="contact-info-icon">✉️</span>
+                        <div>
+                            <strong>E-mail</strong>
+                            <p><a href="mailto:contato@draisis.com.br">contato@draisis.com.br</a></p>
+                        </div>
+                    </div>
+                    <div class="contact-info-item">
+                        <span class="contact-info-icon">🕒</span>
+                        <div>
+                            <strong>Horário de Atendimento</strong>
+                            <p>Segunda à Sexta: 09:00 – 17:00</p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-credentials">
+                        <div class="credential">
+                            <span>CRM-PR</span>
+                            <strong>30.222</strong>
+                        </div>
+                        <div class="credential">
+                            <span>RQE</span>
+                            <strong>18934</strong>
+                        </div>
+                        <div class="credential">
+                            <span>Especialidade</span>
+                            <strong>Medicina de Família</strong>
+                        </div>
+                    </div>
+                    
+                    <a href="#" class="btn btn-primary btn-lg btn-block">
+                        <span class="icon-whatsapp">📱</span> Agendar via WhatsApp
+                    </a>
+                </div>
+
+                <!-- Formulário -->
+                <div class="contact-form-wrapper">
+                    <h2>Envie uma mensagem</h2>
+                    <form id="contactForm" class="contact-form">
+                        <div class="form-group">
+                            <label for="nome">Nome completo</label>
+                            <input type="text" id="nome" placeholder="Seu nome" required />
+                        </div>
+                        <div class="form-group">
+                            <label for="email">E-mail</label>
+                            <input type="email" id="email" placeholder="seu@email.com" required />
+                        </div>
+                        <div class="form-group">
+                            <label for="telefone">Telefone</label>
+                            <input type="tel" id="telefone" placeholder="(00) 00000-0000" required />
+                        </div>
+                        <div class="form-group">
+                            <label for="assunto">Assunto</label>
+                            <select id="assunto">
+                                <option value="">Selecione...</option>
+                                <option>Agendamento de consulta</option>
+                                <option>Dúvidas sobre atendimento</option>
+                                <option>Telemedicina</option>
+                                <option>Outro</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="mensagem">Mensagem</label>
+                            <textarea id="mensagem" placeholder="Como posso ajudá-lo?" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-lg btn-block">
+                            Enviar mensagem
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== MAPA (EMBED) ===== -->
+    <section id="localizacao" class="map-section">
+        <div class="container">
+            <div class="section-header text-center">
+                <span class="section-tag">Localização</span>
+                <h2 class="section-title">Venha me conhecer</h2>
+                <p class="section-subtitle">Consultório no bairro Portão, em Curitiba, com fácil acesso e estacionamento.</p>
+            </div>
+            <div class="map-container">
+                <iframe 
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3601.383078204707!2d-49.308769!3d-25.506883!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x94dce5c55dd69d0b%3A0x5ef9f897a38c1b3b!2sAv.%20Rep.%20Argentina%2C%203021%20-%20Port%C3%A3o%2C%20Curitiba%20-%20PR%2C%2081060-000!5e0!3m2!1spt-BR!2sbr!4v1700000000000" 
+                    width="100%" 
+                    height="450" 
+                    style="border:0;" 
+                    allowfullscreen="" 
+                    loading="lazy" 
+                    referrerpolicy="no-referrer-when-downgrade"
+                    title="Localização do consultório"
+                ></iframe>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== FAQ ===== -->
+    <section id="faq" class="faq-section">
+        <div class="container">
+            <div class="section-header text-center">
+                <span class="section-tag">Dúvidas</span>
+                <h2 class="section-title">Perguntas Frequentes</h2>
+                <p class="section-subtitle">Antes de marcar, tire suas principais dúvidas.</p>
+            </div>
+            
+            <div class="faq-list">
+                <div class="faq-item active">
+                    <div class="faq-question">
+                        <span>Você atende por convênio?</span>
+                        <span class="faq-arrow">▼</span>
+                    </div>
+                    <div class="faq-answer">
+                        Não. O atendimento é exclusivamente particular, o que permite dedicar 1 hora inteira a cada consulta, sem a pressa dos atendimentos por convênio. Assim, posso oferecer um cuidado realmente personalizado e humanizado.
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span>Quanto tempo dura a consulta?</span>
+                        <span class="faq-arrow">▼</span>
+                    </div>
+                    <div class="faq-answer">
+                        Cerca de 1 hora. Tempo para ouvir a sua história com calma, fazer uma avaliação completa e construir um plano de cuidado de verdade, com orientações claras e individualizadas.
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span>A telemedicina funciona mesmo?</span>
+                        <span class="faq-arrow">▼</span>
+                    </div>
+                    <div class="faq-answer">
+                        Sim! A consulta por vídeo tem a mesma duração e atenção da presencial. É indicada para acompanhamento, orientação e muitas primeiras consultas. Quando necessário exame físico, oriento o melhor caminho para você.
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span>O que faz uma médica de família?</span>
+                        <span class="faq-arrow">▼</span>
+                    </div>
+                    <div class="faq-answer">
+                        É a médica que cuida de você de forma ampla e contínua: prevenção, doenças comuns e crônicas, saúde mental, saúde da mulher e coordenação do seu cuidado. É a especialidade mais completa para acompanhar a vida em todas as fases.
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span>Você atende crianças e pessoas idosas?</span>
+                        <span class="faq-arrow">▼</span>
+                    </div>
+                    <div class="faq-answer">
+                        Sim! Atendo diferentes fases da vida do adolescente à pessoa idosa, o que torna possível cuidar de toda a sua família com a mesma qualidade e atenção.
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span>Como faço para agendar?</span>
+                        <span class="faq-arrow">▼</span>
+                    </div>
+                    <div class="faq-answer">
+                        Pelo WhatsApp! É só clicar no botão "Agendar Consulta" em qualquer página, falar com a secretária e escolher o melhor horário para você. Simples, rápido e sem burocracia.
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span>Quais as formas de pagamento?</span>
+                        <span class="faq-arrow">▼</span>
+                    </div>
+                    <div class="faq-answer">
+                        Cartão de débito e crédito, dinheiro e PIX. É solicitado um sinal antecipado para confirmar o agendamento (informado no momento da marcação).
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== CTA SECTION ===== -->
+    <section class="cta-section">
+        <div class="container">
+            <div class="cta-content">
+                <div class="cta-text">
+                    <span class="section-tag text-white">Agende agora</span>
+                    <h2 class="cta-title">Pronta para cuidar de você?</h2>
+                    <p class="cta-description">Agende sua consulta e tenha um atendimento humanizado, com escuta de verdade e cuidado integral.</p>
+                </div>
+                <div class="cta-actions">
+                    <a href="#" class="btn btn-white btn-lg">
+                        <span class="icon-whatsapp">📱</span> Agendar Consulta
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== FOOTER ===== -->
+    <footer class="footer">
+        <!-- mesmo footer das outras páginas -->
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <h3>Dra. Ísis Del Corso</h3>
+                    <p>Médica de Família dedicada a cuidar de você e da sua família com atenção, ciência e acolhimento.</p>
+                    <div class="footer-social">
+                        <a href="#" aria-label="Instagram" class="social-link">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zM5.838 12a6.162 6.162 0 1112.324 0 6.162 6.162 0 01-12.324 0zM12 16a4 4 0 110-8 4 4 0 010 8zm4.965-10.405a1.44 1.44 0 112.881.001 1.44 1.44 0 01-2.881-.001z"/>
+                            </svg>
+                        </a>
+                        <a href="#" aria-label="Facebook" class="social-link">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M22 12c0-5.523-4.477-10-10-10S2 6.477 2 12c0 4.991 3.657 9.128 8.438 9.879V14.89h-2.54V12h2.54V9.797c0-2.506 1.492-3.89 3.777-3.89 1.094 0 2.238.195 2.238.195v2.46h-1.26c-1.243 0-1.63.771-1.63 1.562V12h2.773l-.443 2.89h-2.33v6.989C18.343 21.129 22 16.99 22 12z"/>
+                            </svg>
+                        </a>
+                        <a href="#" aria-label="YouTube" class="social-link">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M23.498 6.186a3.016 3.016 0 00-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 00.502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 002.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 002.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+                
+                <div class="footer-links">
+                    <h4>Navegação</h4>
+                    <ul>
+                        <li><a href="index.html">Início</a></li>
+                        <li><a href="sobre.html">Sobre</a></li>
+                        <li><a href="especialidades.html">Especialidades</a></li>
+                        <li><a href="depoimentos.html">Depoimentos</a></li>
+                        <li><a href="blog.html">Blog</a></li>
+                        <li><a href="contato.html">Contato</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-links">
+                    <h4>Atendimento</h4>
+                    <ul>
+                        <li><a href="contato.html">Agendar Consulta</a></li>
+                        <li><a href="contato.html#faq">Perguntas Frequentes</a></li>
+                        <li><a href="contato.html#localizacao">Localização</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-contact">
+                    <h4>Contato</h4>
+                    <ul>
+                        <li>
+                            <span class="contact-icon">📞</span>
+                            <a href="tel:+5541998520705">(41) 99852-0705</a>
+                        </li>
+                        <li>
+                            <span class="contact-icon">✉️</span>
+                            <a href="mailto:contato@draisis.com.br">contato@draisis.com.br</a>
+                        </li>
+                        <li>
+                            <span class="contact-icon">📍</span>
+                            <span>Av. Rep. Argentina, 3021<br />Portão - Curitiba/PR</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>Dra. Ísis Del Corso – CRM/PR 30.222 | RQE 18934</p>
+                <p>© 2026 Todos os direitos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <button class="back-to-top" id="backToTop" aria-label="Voltar ao topo">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M18 15l-6-6-6 6"/>
+        </svg>
+    </button>
+
+    <script src="js/smooth-scroll.js"></script>
+    <script src="js/form.js"></script>
+    <script src="js/faq.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>
